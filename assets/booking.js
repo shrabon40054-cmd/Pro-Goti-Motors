@@ -1,5 +1,10 @@
 const bookingForm = document.getElementById("bookingForm");
-const requestedService = new URLSearchParams(location.search).get("service");
+const bookingParams = new URLSearchParams(location.search);
+const requestedService = bookingParams.get("service");
+const requestType = bookingParams.get("request");
+if (requestType === "quote" || requestType === "booking") {
+  bookingForm.elements.type.value = requestType === "quote" ? "Quote" : "Booking";
+}
 const serviceSelector = document.getElementById("serviceSelect");
 const matchingService = Array.from(serviceSelector.options)
   .find(option => option.dataset.slug === requestedService);
