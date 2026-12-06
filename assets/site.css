@@ -1,6 +1,7 @@
 .section-grid { display: grid; gap: 24px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.section-grid.gallery { grid-template-columns: repeat(4,minmax(0,1fr)); }
 .gallery figure { margin: 0; }
-.gallery img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #edf3ef; border-radius: 14px; }
+.gallery img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; background: #edf3ef; border-radius: 14px; }
 .gallery figcaption { margin-top: 10px; color: #52695b; font-size: .95rem; }
 .review-card { background: #eef6f1; border-radius: 18px; padding: 28px; }
 .workshop-map { width: 100%; border: 0; border-radius: 14px; min-height: 235px; background: #e0ebe3; }
@@ -29,3 +30,5 @@
 .detail-cta a + a { background: #07502d; }
 .detail-footer { padding: 22px 0; background: #e8f1eb; }
 @media (max-width: 700px) { .section-grid { grid-template-columns: minmax(0,1fr); } }
+
+@media (max-width: 850px) { .section-grid.gallery { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; } }
