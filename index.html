@@ -66,7 +66,15 @@ section[id], #home { scroll-margin-top: 108px; }
   .mobile-actions .btn { padding: 10px; }
   html { scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
 }
-</style></head><body>
+</style><link rel="canonical" href="https://pro-goti-motors.vercel.app/">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:title" content="Pro-Goti Motors | Campbelltown Mechanics &amp; Tyres">
+<meta property="og:description" content="Workshop services, tyres, repairs and booking enquiries in Campbelltown.">
+<meta property="og:image" content="https://pro-goti-motors.vercel.app/assets/pro-goti-banner.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Pro-Goti Motors", "url": "https://pro-goti-motors.vercel.app/", "telephone": "+61413513626", "image": "https://pro-goti-motors.vercel.app/assets/pro-goti-banner.webp", "address": {"@type": "PostalAddress", "streetAddress": "51 Bradbury Ave", "addressLocality": "Campbelltown", "addressRegion": "NSW", "postalCode": "2560", "addressCountry": "AU"}, "openingHours": ["Mo-Fr 08:00-17:00", "Sa 08:00-13:00"]}</script>
+<script defer src="/assets/track.js"></script>
+<script defer src="/assets/booking.js"></script>
+</head><body>
 <div class="top"><div class="wrap"><span>📍 51 Bradbury Ave, Campbelltown NSW 2560</span><span>Mon–Fri 8am–5pm &nbsp; · &nbsp; Sat 8am–1pm &nbsp; · &nbsp; <a href="tel:+61413513626">0413 513 626</a></span></div></div>
 <header class="header"><nav class="wrap nav" aria-label="Main navigation"><a href="#home" class="logo-crop" aria-label="Pro-Goti Motors home"><img src="./assets/pro-goti-logo.webp" width="1045" height="500" alt="Pro-Goti Motors logo"></a><div id="navlinks" class="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#booking">Book a Service</a><a href="#contact">Contact</a></div><a href="tel:+61413513626" class="btn dark">☎ &nbsp; Call Workshop</a><button class="toggle" type="button" id="toggle" aria-label="Toggle menu" aria-controls="navlinks" aria-expanded="false">☰</button></nav></header>
 <main id="home"><section class="hero"><div class="wrap hero-layout"><div><h1>Mechanic &amp; Tyre Shop in <span>Campbelltown</span></h1><p>Dependable mechanical servicing, tyres, diagnostics and vehicle inspections at your local Campbelltown workshop.</p><div class="hero-actions"><a class="btn" href="#booking">Book a Service</a><a class="btn outline" href="tel:+61413513626">Call Workshop</a></div><div class="chips"><span>✓ Logbook Servicing</span><span>✓ Tyres & Repairs</span><span>✓ Pink Slip Enquiries</span></div></div>
@@ -78,9 +86,44 @@ section[id], #home { scroll-margin-top: 108px; }
 <div class="quick"><div class="wrap"><div><b>●</b> Local Campbelltown workshop</div><div><b>●</b> Mechanical repairs &amp; tyres</div><div><b>●</b> Book by phone or SMS</div></div></div>
 <section class="pad light" id="services"><div class="wrap"><div class="section-title"><div><span class="label">Workshop services</span><h2>Everything your car needs.</h2><p class="lead">From scheduled maintenance to unexpected repairs, talk to our team about your vehicle.</p></div><a href="#booking" class="btn dark">Enquire Now ↗</a></div><div class="services" id="servicesList"></div></div></section>
 <section class="pad" id="about"><div class="wrap about"><figure><img src="./Pro-Goti%20Motors%20Workshop%20Services-1.webp" loading="lazy" alt="Pro-Goti Motors full workshop services, phone number and operating hours"></figure><div><span class="label">About us</span><h2>Local service.<br>Real peace of mind.</h2><p>Pro-Goti Motors is a local mechanics and tyre shop at 51 Bradbury Avenue, Campbelltown. We provide vehicle servicing, mechanical repairs, tyre fitting and diagnostic services to help keep you moving.</p><div class="tick"><i>✓</i> Convenient Campbelltown location</div><div class="tick"><i>✓</i> Mechanical servicing and repair enquiries</div><div class="tick"><i>✓</i> Speak directly with our workshop team</div><p><a href="tel:+61413513626" class="btn dark">Call Us Now ↗</a></p></div></div></section>
-<section class="book" id="booking"><div class="wrap bookgrid"><div><div class="kicker">Get your car looked after</div><h2>Request a booking or quote.</h2><p class="lead">Share your vehicle details and prepare an SMS to the workshop. All appointments and quotes require workshop confirmation.</p><div class="contact-mini"><div>☎ &nbsp; <span><small>Call our workshop</small><strong><a href="tel:+61413513626">0413 513 626</a></strong></span></div><div>📍 &nbsp; <span><small>Visit us</small><strong>51 Bradbury Ave, Campbelltown NSW 2560</strong></span></div><div>◷ &nbsp; <span><small>Workshop hours</small><strong>Mon–Fri 8am–5pm | Sat 8am–1pm</strong></span></div></div></div><form id="bookingForm" class="form"><h3>Tell us about your vehicle</h3><p class="small">Complete the details to prepare your text message.</p><div class="fields"><label>Request type<select name="type"><option>Booking</option><option>Quote</option></select></label><label>Service<select name="service" id="serviceSelect"></select></label><label>Your name<input name="name" autocomplete="name" required placeholder="Full name"></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="04xx xxx xxx"></label><label class="wide">Vehicle make and model<input name="vehicle" required placeholder="e.g. Toyota Corolla 2018"></label><label>Preferred date<input name="date" type="date"></label><label>Registration (optional)<input name="rego" placeholder="ABC123"></label><label class="wide">Additional details<textarea name="details" rows="3" placeholder="What needs attention?"></textarea></label></div><button class="btn" type="submit">Prepare SMS Request →</button><small>Your details are not stored on a server. Review and send the SMS from your own device. Booking is not confirmed until the workshop replies.</small><div class="sent" id="sent"><strong>Your SMS is ready</strong><textarea readonly id="message"></textarea><a id="smsLink" class="btn" href="#">Open SMS App ↗</a></div></form></div></section>
-<section class="pad" id="contact"><div class="wrap"><div class="section-title"><div><span class="label">Find us</span><h2>Visit our Campbelltown workshop.</h2></div></div><div class="contact-layout"><div class="address"><h3>Pro-Goti Motors</h3><p>51 Bradbury Ave<br>Campbelltown NSW 2560, Australia</p><p><strong>Contact:</strong> Abdul Sayed<br><strong>Phone:</strong> <a href="tel:+61413513626">0413 513 626</a></p><h3 style="font-size:20px;margin-top:24px">Opening Hours</h3><div class="hours"><span>Monday – Friday</span><strong>8:00am – 5:00pm</strong></div><div class="hours"><span>Saturday</span><strong>8:00am – 1:00pm</strong></div><div class="hours"><span>Sunday</span><strong>Call to confirm</strong></div></div><div class="map"><div class="pin">📍</div><h3>Come and visit us</h3><p>Get directions to our workshop in Campbelltown.</p><a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=51+Bradbury+Ave+Campbelltown+NSW+2560+Australia">Google Maps Directions ↗</a></div></div></div></section></main>
-<footer class="footer"><div class="wrap"><div><strong>PRO-GOTI MOTORS</strong><div class="copyright">Your Local Mechanics &amp; Tyre Shop</div></div><div><a href="#services">Services</a> &nbsp; · &nbsp; <a href="#booking">Booking</a> &nbsp; · &nbsp; <a href="#contact">Contact</a></div><div class="copyright">© <span id="year">2026</span> Pro-Goti Motors</div></div></footer>
+<section class="pad light" id="gallery">
+<div class="wrap">
+  <div class="section-title"><div><span class="label">Gallery</span><h2>Workshop signage and services</h2></div></div>
+  <div class="section-grid gallery">
+    <figure><img src="/assets/pro-goti-banner.webp" alt="Pro-Goti Motors workshop banner" width="1765" height="499" loading="lazy"><figcaption>Pro-Goti Motors workshop banner</figcaption></figure>
+    <figure><img src="/Pro-Goti%20Motors%20Workshop%20Services-1.webp" alt="Workshop services and opening hours on the Pro-Goti Motors sign" width="1536" height="1024" loading="lazy"><figcaption>Workshop services and opening hours</figcaption></figure>
+  </div>
+</div>
+</section>
+<section class="pad" id="reviews">
+<div class="wrap review-card">
+  <h2>Find Pro-Goti Motors on Google Maps</h2>
+  <p class="lead">Find our workshop on Google Maps and check for customer reviews.</p>
+  <a class="btn dark" data-track="maps_listing" href="https://www.google.com/maps/search/?api=1&amp;query=Pro-Goti+Motors+51+Bradbury+Ave+Campbelltown+NSW+2560" target="_blank" rel="noopener">Find us on Google Maps ↗</a>
+</div>
+</section>
+<section class="book" id="booking"><div class="wrap bookgrid"><div><div class="kicker">Get your car looked after</div><h2>Request a booking or quote.</h2><p class="lead">Send the workshop your vehicle details online or by SMS. All appointments and quotes require workshop confirmation.</p><div class="contact-mini"><div>☎ &nbsp; <span><small>Call our workshop</small><strong><a href="tel:+61413513626">0413 513 626</a></strong></span></div><div>📍 &nbsp; <span><small>Visit us</small><strong>51 Bradbury Ave, Campbelltown NSW 2560</strong></span></div><div>◷ &nbsp; <span><small>Workshop hours</small><strong>Mon–Fri 8am–5pm | Sat 8am–1pm</strong></span></div></div></div><form id="bookingForm" class="form" method="post"><h3>Tell us about your vehicle</h3><p class="small">Choose Booking or Quote and enter a phone number the workshop can call.</p><div class="fields"><label>Request type<select name="type"><option>Booking</option><option>Quote</option></select></label><label>Service<select name="service" id="serviceSelect"></select></label><label>Your name<input name="name" maxlength="100" autocomplete="name" required placeholder="Full name"></label><label>Phone number<input name="phone" maxlength="40" type="tel" autocomplete="tel" required placeholder="04xx xxx xxx"></label><label class="wide">Vehicle make and model<input name="vehicle" maxlength="120" required placeholder="e.g. Toyota Corolla 2018"></label><label>Preferred date<input name="date" type="date"></label><label>Registration (optional)<input name="rego" maxlength="30" placeholder="ABC123"></label><label class="wide">Additional details<textarea name="details" maxlength="1200" rows="3" placeholder="What needs attention?"></textarea></label></div><div class="trap" aria-hidden="true"><label>Leave this blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit" disabled value="email">Send Online Request</button>
+<button class="btn secondary-submit" type="submit" disabled value="sms">Prepare SMS Request</button>
+<p id="emailFeedback" class="form-feedback" role="status"></p>
+<small>Online requests are sent to the workshop by email via FormSubmit. Review and send SMS requests from your own device. The workshop will confirm availability and pricing.</small>
+<noscript><p>Please call <a href="tel:+61413513626">0413 513 626</a> to request a booking or quote.</p></noscript><div class="sent" id="sent"><strong>Your SMS is ready</strong><textarea readonly id="message"></textarea><a id="smsLink" class="btn" href="#">Open SMS App ↗</a></div></form></div></section>
+<section class="pad light" id="faq">
+<div class="wrap">
+  <div class="section-title"><div><span class="label">FAQ</span><h2>Before you visit</h2></div></div>
+  <div class="faq-list">
+    <details><summary>Should I book before coming in?</summary><p>Send a booking request or call ahead so the workshop can confirm availability.</p></details>
+    <details><summary>What information should I provide for a quote?</summary><p>Share the make, model and year of your vehicle, the service you need and any symptoms. Include the tyre size if you’re enquiring about tyres.</p></details>
+    <details><summary>Are you open on Saturdays?</summary><p>Yes, from 8 am to 1 pm. Call to confirm Sunday availability.</p></details>
+    <details><summary>Can I request a Pink Slip inspection?</summary><p>Yes. Choose Pink Slip in the form or call the workshop to confirm availability and what to bring.</p></details>
+  </div>
+</div>
+</section>
+<section class="pad" id="contact"><div class="wrap"><div class="section-title"><div><span class="label">Find us</span><h2>Visit our Campbelltown workshop.</h2></div></div><div class="contact-layout"><div class="address"><h3>Pro-Goti Motors</h3><p>51 Bradbury Ave<br>Campbelltown NSW 2560, Australia</p><p><strong>Contact:</strong> Abdul Sayed<br><strong>Phone:</strong> <a href="tel:+61413513626">0413 513 626</a></p><h3 style="font-size:20px;margin-top:24px">Opening Hours</h3><div class="hours"><span>Monday – Friday</span><strong>8:00am – 5:00pm</strong></div><div class="hours"><span>Saturday</span><strong>8:00am – 1:00pm</strong></div><div class="hours"><span>Sunday</span><strong>Call to confirm</strong></div></div><div class="map"><iframe class="workshop-map" title="Map of 51 Bradbury Avenue, Campbelltown" loading="lazy" src="https://www.google.com/maps?output=embed&amp;q=51+Bradbury+Ave%2C+Campbelltown+NSW+2560%2C+Australia"></iframe>
+<h3>Pro-Goti Motors</h3>
+<p>51 Bradbury Ave, Campbelltown NSW 2560</p>
+<a class="btn dark" data-track="directions" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=51+Bradbury+Ave%2C+Campbelltown+NSW+2560%2C+Australia">Get Directions ↗</a></div></div></div></section></main>
+<footer class="footer"><div class="wrap"><div><strong>PRO-GOTI MOTORS</strong><div class="copyright">Your Local Mechanics &amp; Tyre Shop</div></div><div><a href="#services">Services</a> · <a href="#gallery">Gallery</a> · <a href="#reviews">Reviews</a> · <a href="#faq">FAQ</a> · <a href="#contact">Contact</a></div><div class="copyright">© <span id="year">2026</span> Pro-Goti Motors</div></div></footer>
 <nav class="mobile-actions" aria-label="Quick workshop actions">
   <a class="btn dark" href="tel:+61413513626">Call Workshop</a>
   <a class="btn" href="#booking">Book a Service</a>
@@ -95,17 +138,29 @@ const serviceIconPaths = {
   diagnostics: "M3 4h18v16H3zM6 12h3l2-4 3 8 2-4h2",
   inspection: "M8 4H5v18h14V4h-3M9 2h6v5H9zm0 12 2 2 4-4",
 };
-const data=[["book","Logbook Servicing","Scheduled servicing and maintenance enquiries."],["repair","General Mechanical Repairs","Mechanical faults and repair requirements."],["wheel","Tyre Fitting","Tyre fitting and tyre service enquiries."],["brake","Brakes & Suspension","Brake and suspension servicing enquiries."],["battery","Batteries","Battery testing and replacement enquiries."],["diagnostics","Diagnostic Scanning","Investigate warning lights and vehicle faults."],["inspection","Pink Slip","Vehicle safety inspection enquiries."]];const grid=document.getElementById("servicesList"),sel=document.getElementById("serviceSelect");data.forEach(([ic,n,d])=>{const card=document.createElement("article");card.className="service";const sym=document.createElement("div");sym.className="symbol";sym.setAttribute("aria-hidden", "true");
+const data = [["book", "logbook-servicing", "Logbook Servicing", "Ask about scheduled servicing for your vehicle."], ["repair", "mechanical-repairs", "General Mechanical Repairs", "Get help with mechanical faults, unusual noises and other repair concerns."], ["wheel", "tyre-fitting", "Tyre Fitting", "Enquire about tyre supply, replacement and fitting."], ["brake", "brakes-suspension", "Brakes & Suspension", "Discuss brake noise, ride quality or handling concerns with the workshop."], ["battery", "batteries", "Batteries", "Ask about battery testing and replacement for your vehicle."], ["diagnostics", "diagnostic-scanning", "Diagnostic Scanning", "Enquire about dashboard warning lights and vehicle faults."], ["inspection", "pink-slip", "Pink Slip", "Contact the workshop to confirm vehicle safety inspection availability."]];
+const grid=document.getElementById("servicesList"),sel=document.getElementById("serviceSelect");data.forEach(([ic,slug,n,d])=>{const card=document.createElement("article");card.className="service";const sym=document.createElement("div");sym.className="symbol";sym.setAttribute("aria-hidden", "true");
 const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
 svg.setAttribute("viewBox", "0 0 24 24");
 const path = document.createElementNS(svg.namespaceURI, "path");
 path.setAttribute("d", serviceIconPaths[ic]);
 svg.append(path);
 sym.append(svg);
-const h=document.createElement("h3");h.textContent=n;const p=document.createElement("p");p.textContent=d;const a=document.createElement("a");a.href="#booking";a.textContent="Request service →";a.addEventListener("click",()=>sel.value=n);card.append(sym,h,p,a);grid.append(card);sel.add(new Option(n,n))});sel.add(new Option("Other","Other"));
+const h=document.createElement("h3");h.textContent=n;const p=document.createElement("p");p.textContent=d;const a=document.createElement("a");a.href="#booking";a.textContent="Request service →";a.addEventListener("click",()=>sel.value=n);const details = document.createElement("a");
+details.href = `/services/${slug}.html`;
+details.textContent = "Service details";
+details.setAttribute("aria-label", `${n} service details`);
+const actions = document.createElement("div");
+actions.className = "service-actions";
+actions.append(a, details);
+card.append(sym,h,p,actions);
+grid.append(card);
+const option = new Option(n,n);
+option.dataset.slug = slug;
+sel.add(option)});sel.add(new Option("Other","Other"));
 document.getElementById("toggle").addEventListener("click",()=>{const links=document.getElementById("navlinks"),opened=links.classList.toggle("open");document.getElementById("toggle").setAttribute("aria-expanded",String(opened))});document.querySelectorAll("#navlinks a").forEach(link => link.addEventListener("click", () => {
   document.getElementById("navlinks").classList.remove("open");
   document.getElementById("toggle").setAttribute("aria-expanded", "false");
 }));
-document.getElementById("bookingForm").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget);const m="Pro-Goti Motors – "+f.get("type")+" Request\nName: "+f.get("name")+"\nPhone: "+f.get("phone")+"\nVehicle: "+f.get("vehicle")+"\nRegistration: "+(f.get("rego")||"Not provided")+"\nService: "+f.get("service")+"\nPreferred date: "+(f.get("date")||"Flexible")+"\nDetails: "+(f.get("details")||"Not provided");document.getElementById("message").value=m;document.getElementById("smsLink").href="sms:+61413513626?body="+encodeURIComponent(m);document.getElementById("sent").classList.add("show")});document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent=new Date().getFullYear();
 </script></body></html>
