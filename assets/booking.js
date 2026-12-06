@@ -35,6 +35,7 @@ bookingForm.addEventListener("submit", async event => {
   event.preventDefault();
   const form = event.currentTarget;
   const fields = new FormData(form);
+  fields.set("rego", fields.get("rego").trim());
   const feedback = document.getElementById("emailFeedback");
   const sms = document.getElementById("sent");
 
@@ -44,7 +45,7 @@ bookingForm.addEventListener("submit", async event => {
       `Name: ${fields.get("name")}`,
       `Phone: ${fields.get("phone")}`,
       `Vehicle: ${fields.get("vehicle")}`,
-      `Registration: ${fields.get("rego") || "Not provided"}`,
+      `Registration: ${fields.get("rego")}`,
       `Service: ${fields.get("service")}`,
       `Preferred date: ${fields.get("date") || "Flexible"}`,
       `Details: ${fields.get("details") || "Not provided"}`
