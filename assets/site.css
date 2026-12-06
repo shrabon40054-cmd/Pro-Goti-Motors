@@ -75,3 +75,38 @@
   .navlinks > a { padding-block: 10px; }
   .nav-dropdown { position: static; box-shadow: none; }
 }
+
+.hero { padding: clamp(24px, 4vw, 46px) 0; }
+.hero-visual { aspect-ratio: 16/9; max-height: 340px; }
+.hero-layout { gap: clamp(18px, 3vw, 36px); }
+.hero h1 { margin-bottom: 12px; }
+.hero p { margin-bottom: 18px; }
+.hero .chips { margin-top: 16px; }
+section.pad, .book { padding-block: clamp(34px, 5vw, 58px); }
+.section-title { margin-bottom: 20px; }
+.service { padding: 16px; min-height: 185px; }
+.service[hidden] { display: none; }
+.more-services { margin-top: 16px; }
+.workshop-intro { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: center; gap: 28px; }
+.about-copy p { color: var(--muted); }
+.section-grid.gallery-preview { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.gallery-preview img { aspect-ratio: 4/3; object-position: center 43%; }
+.gallery-more { margin-top: 10px; }
+.gallery-more summary { font-weight: 750; cursor: pointer; color: var(--g); }
+.gallery-more[open] summary { margin-bottom: 12px; }
+.map-actions { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+#gallery, #reviews { scroll-margin-top: 108px; }
+@media (max-width: 960px) {
+  .hero-visual { order: 0; }
+}
+@media (max-width: 600px) {
+  .workshop-intro { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .services { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+  .service { padding: 12px; min-height: 0; }
+  .service h3 { font-size: 16px; margin: 10px 0 6px; }
+  .service p { margin-bottom: 10px; }
+  .service .symbol { width: 36px; height: 36px; }
+  .service .symbol svg { width: 20px; height: 20px; }
+  .hero-actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .hero-actions .btn { padding-inline: 8px; }
+}
